@@ -151,7 +151,7 @@ with st.container(border=True):
     with logo:
         st.markdown(
             '<div class="brand-title">'
-            '📦 INVENTORY DEMAND FORECASTINGI'
+            '📦 INVENTORY DEMAND FORECASTING'
             '</div>',
             unsafe_allow_html=True
         )
